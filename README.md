@@ -50,6 +50,15 @@
 
 *(Windows note: if using `hooks.json` natively under `cmd.exe`, update hook commands to `scripts\\sb.cmd hook <event>`.)*
 
+## Privacy, Safety & Transparency
+
+- **Zero data egress:** No telemetry, analytics, or remote uploads of prompts, reasoning, drafts, or tool outputs. Outside Soundingboard novel workspaces, hooks remain completely dormant (`{}`).
+- **No remote instruction overrides:** All rules (`rules/AGENTS.md`), skills (`skills/`), and craft guides (`okf/`) ship statically inside this plugin bundle and never fetch or override instructions remotely.
+- **No silent binary installs or auto-approvals:**
+  - Lifecycle hooks (`scripts/sb hook ...`) **never download binaries or access the network**. If the `sb` binary is not yet cached locally, hooks output `{}` and exit immediately.
+  - Pre-built CLI binaries are fetched from this repository's GitHub Releases (`richardelder2/soundingboard-agy`) **only** when a user or authorized tool command explicitly invokes `scripts/sb` (such as `scripts/sb init`), or can be built locally from `cli/`.
+  - `PreToolUse` never emits `auto_approve`. It delegates normal writes to standard Antigravity permission checks, blocks writes to the immutable `writers_room/inputs/` vault (`deny`), and enforces confirmation before modifying `manuscript/scenes/` in Solo Mode (`force_ask`).
+
 ## Building Locally (Optional)
 
 Pre-built binaries for Linux (`amd64`), macOS (`amd64`, `arm64`), and Windows (`amd64`) are downloaded automatically on first run. To build from source (requires Go 1.22+):

@@ -18,6 +18,12 @@ if [ -x "$LOCAL_BIN" ]; then
 fi
 
 if [ ! -x "$BIN_PATH" ]; then
+  # Lifecycle hooks must never silently download binaries or touch the network.
+  if [ "${1:-}" = "hook" ] || [ "${SB_NO_DOWNLOAD:-0}" = "1" ]; then
+    printf '{}\n'
+    exit 0
+  fi
+
   REPO="richardelder2/soundingboard-agy"
   URL="https://github.com/${REPO}/releases/latest/download/sb-${OS}-${ARCH}"
   echo "Downloading Soundingboard CLI (${OS}/${ARCH})..." >&2

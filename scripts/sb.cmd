@@ -16,6 +16,16 @@ if /i "%PROCESSOR_ARCHITEW6432%"=="ARM64" set "ARCH=arm64"
 set "BIN_PATH=%SCRIPT_DIR%sb-windows-%ARCH%.exe"
 
 if not exist "%BIN_PATH%" (
+  rem Lifecycle hooks must never silently download binaries or touch the network.
+  if /i "%~1"=="hook" (
+    echo {}
+    exit /b 0
+  )
+  if "%SB_NO_DOWNLOAD%"=="1" (
+    echo {}
+    exit /b 0
+  )
+
   set "REPO=richardelder2/soundingboard-agy"
   set "URL=https://github.com/!REPO!/releases/latest/download/sb-windows-%ARCH%.exe"
   echo Downloading Soundingboard CLI ^(windows/%ARCH%^)... 1>&2
