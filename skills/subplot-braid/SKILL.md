@@ -1,6 +1,6 @@
 ---
 name: subplot-braid
-description: Calculate thread dormancy and weave neglected secondary storylines into upcoming chapter beats in a Soundingboard workspace.
+description: Subplot tools — spot neglected secondary storylines and weave them naturally into upcoming scenes.
 ---
 
 # Subplot Braiding Playbook Skill

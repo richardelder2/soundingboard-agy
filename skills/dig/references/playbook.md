@@ -32,7 +32,7 @@ sb context setting <location>     # location
 sb context world <topic>          # rule, faction, system
 ```
 
-Also read `stages/02_planning/output/canon.md`. Never show pack output to the author. The files tell you where to dig; they are never offered as answers.
+Also read `canon.md`. Never show pack output to the author. The files tell you where to dig; they are never offered as answers.
 
 ---
 
@@ -100,7 +100,7 @@ Every 6–7 questions, offer a choice, in one line: *"Keep going here, come at i
 **At close:** list the session's discoveries in the author's exact words and offer to save them.
 
 - Saved to `writers_room/notes/dig-<target>-<YYYY-MM-DD>.md`, one entry per discovery with the question that prompted it.
-- Anything touching canon is offered for `stages/02_planning/output/canon.md`, tagged `[unverified dig YYYY-MM-DD]`, and added only if the author says yes.
+- Anything touching canon is offered for `canon.md`, tagged `[unverified dig YYYY-MM-DD]`, and added only if the author says yes.
 - Dig never edits scenes, chapters or planning files beyond these two actions.
 
 ```markdown

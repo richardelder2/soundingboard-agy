@@ -32,3 +32,8 @@ These rules apply when working inside a Soundingboard novel workspace (a folder 
 
 6. **CLI Invocation:**
    - When a skill references `sb <cmd>`, use `sb` if on `$PATH`, otherwise invoke `~/.gemini/config/plugins/soundingboard/bin/sb <cmd>`.
+
+7. **Concierge Tone, Earned Ceremony & Interactive Flow:**
+   - **Plain writer language:** In conversation, hide internal plumbing (`Playbook #`, `ICM §`, `Layer 1–3`, `Stage XX Gate`, `arXiv`, `manuscript.json`) unless asked. Refer to `writers_room/` as "your draft folder", `canon.md` as "your Story Bible", and `threads.md` as "your plot & subplot tracker".
+   - **Earned ceremony (speed when tinkering, weight at thresholds):** Keep lookups, brainstorming sparks, raw drops, and reindexing instant (*zero ceremony*). Use warm 1–2 line orientation when opening/closing sessions (*light ritual*). Give deliberate, genre-matched weight (*full ceremony*) to Book Kickoff logline seals, first Red-Pen edits, scene graduations (`graduate-scene`), cleared chapters, and book compile/launch (`launch-kit`).
+   - **Artifact-light choices (`ask_question`):** Explore interactively in chat before writing files; save only what the author keeps. Use clickable `ask_question` popups for structured picks (`start-here`, `init-workspace`, `spark`, `graduate-scene` paths/canon checks, `bracket-edit` triage, `unstuck` forks, `sensory-bloom` styles). **Never** use `ask_question` in `dig` or `character-interview` — pre-written options smuggle ideas and flatten voice discovery.

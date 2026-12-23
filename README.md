@@ -7,15 +7,16 @@
 
 ## What This Plugin Ships
 
-- **Rules (`rules/AGENTS.md`):** Authorial Sovereignty, Solo/Hybrid-first modes, The Bracket Method (`[suggestion]`), Dynamic Context Isolation, and the `writers_room/` Immunity Shield.
-- **25 Craft & Workflow Skills (`skills/`):**
-  - *Workspace & Pipeline:* `init-workspace`, `graduate-scene`, `ingest-debrief`, `bracket-edit`
-  - *Planning & Structure:* `dig`, `stage-scene`, `therefore-but`, `plot-interrogator`, `structure-humanize`, `unstuck`
-  - *Characters & Dialogue:* `character-dna`, `character-interview`, `dialogue-heat`, `tactical-naming`, `wwxdu`
+- **Rules (`rules/AGENTS.md`):** Authorial Sovereignty, Solo/Hybrid-first modes, The Bracket Method (`[suggestion]`), Earned Ceremony & Plain-Language Concierge tone, Interactive Choices (`ask_question` popups where structured; plain chat in `dig` / `character-interview`), Dynamic Context Isolation, and the `writers_room/` Immunity Shield.
+- **29 Craft & Workflow Skills (`skills/`):**
+  - *Start & Keep Things Straight:* `start-here`, `init-workspace`, `ingest-debrief`, `graduate-scene`, `continuity-check`
+  - *Discover, Spark & Plan:* `dig`, `spark`, `stage-scene`, `therefore-but`, `plot-interrogator`, `unstuck`
+  - *Cast, Voice & Worlds:* `character-dna`, `character-interview`, `wwxdu`, `tactical-naming`, `lore-brainstorm`, `tactical-worldbuilding`
   - *Subplots & Theme:* `subplot-genesis`, `subplot-braid`, `subplot-collision`, `subplot-resolution`, `theme-weaver`
-  - *Prose & World:* `sensory-bloom`, `narrative-authenticity`, `blind-reader`, `lore-brainstorm`, `tactical-worldbuilding`
-- **OKF Knowledge Bundle (`okf/`):** 136 Open Knowledge Format craft cards, narrative audit rubrics, and voice calibration guides.
-- **Workspace Templates (`templates/`):** Local-first Markdown/YAML templates (`writers_room/`, `stages/`, `manuscript/`, `canon.md`, `threads.md`).
+  - *Sharpen, Road-Test & Launch:* `sensory-bloom`, `dialogue-heat`, `blind-reader`, `narrative-authenticity`, `structure-humanize`, `bracket-edit`, `launch-kit`
+- **OKF Knowledge Bundle (`okf/`):** 139 Open Knowledge Format craft cards, narrative audit rubrics, and voice calibration guides (including the Four Throughlines lens, Discovery Writer Fast-Track, and Blurb/Query craft guide).
+- **Lifecycle Hooks (`hooks.json`):** Cross-platform `sb hook` handlers providing dormant-safe `SessionStart` orientation, `PreToolUse` protection for `writers_room/inputs/` and Solo Mode scenes, and silent `PostToolUse` reindexing.
+- **Workspace Templates (`templates/`):** Local-first Markdown/YAML templates (`writers_room/`, `stages/`, `manuscript/`, `canon.md`, `threads.md`, `preferences.md`).
 - **Zero-Prereq Go CLI (`cli/`):** Single-binary `sb` tool with cross-platform GitHub Releases and auto-bootstrappers (`bin/sb` for Linux/macOS, `bin/sb.cmd` for Windows).
 
 ## Quickstart
@@ -27,24 +28,27 @@
    ```
    *(For local development, symlink this repository into `~/.gemini/config/plugins/soundingboard`.)*
 2. **Initialize a novel workspace:** Open any empty novel folder or Obsidian vault in Antigravity and ask:
-   > *"Initialize a local-first Soundingboard novel workspace here."*
+   > *"Set up my book project in this folder and help me get started."*
    *(Or run `bin/sb init` directly.)*
 
 ## `sb` CLI Commands
 
 | Command | Purpose |
 | :--- | :--- |
-| `sb init` | Scaffold local-first workspace (`writers_room/`, `stages/`, `manuscript/`, `canon.md`, `threads.md`) |
+| `sb init` | Scaffold local-first workspace (`writers_room/`, `stages/`, `manuscript/`, `canon.md`, `threads.md`, `preferences.md`) |
 | `sb status` | Show scene/chapter counts and word totals |
-| `sb reindex` | Rebuild `manuscript.json` from `manuscript/scenes/` and `chapters/` |
+| `sb reindex` | Rebuild `manuscript.json` from `manuscript/scenes/` |
 | `sb graduate [--move] <draft>` | Promote a draft into `manuscript/scenes/sc-XXXX.md` and harvest `[unverified]` canon entries |
 | `sb canon [--unverified]` | Inspect `canon.md` entries and `[unverified]` tags |
 | `sb threads` | Summarize active and resolved threads in `threads.md` |
 | `sb doctor` | Validate workspace structure, manifest sync, and canon health |
-| `sb context [query]` | Assemble a token-disciplined context packet |
+| `sb context [mode] [target]` | Assemble a token-disciplined context packet (skips `writers_room/` unless explicitly named) |
+| `sb hook <event>` | Handle Antigravity lifecycle hooks (`session-start`, `pre-tool`, `post-tool`) via JSON stdin/stdout |
 | `sb audit [path]` | Run deterministic prose/continuity diagnostics (skips `writers_room/` by default) |
 | `sb okf-lint [dir]` | Validate OKF markdown files |
-| `sb compile [out.html]` | Compile chapter playlists or scenes into clean, print-ready HTML |
+| `sb compile [out.html]` | Compile scenes into clean, print-ready HTML |
+
+*(Windows note: if using `hooks.json` natively under `cmd.exe`, update hook commands to `bin\\sb.cmd hook <event>`.)*
 
 ## Building Locally (Optional)
 

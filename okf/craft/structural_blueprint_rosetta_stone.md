@@ -57,3 +57,4 @@ When an author feels stuck using one model:
 - **Option A (Translate to 7-Point):** *"If your Midpoint is the secret heist success, your Pinch 1 must be the syndicate realizing they were robbed and locking the city gates."*
 - **Option B (Translate to Story Circle):** *"You have the 'Find', but your protagonist hasn't paid the 'Take' price yet. What does seizing this prize cost them emotionally?"*
 - **Option C (Retain Author Dialect):** Map the author's custom scene sequence directly onto Stage 02 planning cards without renaming their beats.
+- **Bonus Depth Check:** If every plot beat hits but the story still feels thin, check [four_throughlines_lens.md](./four_throughlines_lens.md) (Big Picture, Hero's Inner Battle, Challenger, Relationship Heart).

@@ -1,6 +1,6 @@
 ---
 name: narrative-authenticity
-description: Apply human-authenticity rules (structural and prose tells) when planning, drafting, or auditing chapters in a Soundingboard workspace.
+description: Guide natural, human-sounding story structure and prose while planning, drafting, or checking chapters (prevention & audit rules). For repairing structural AI tells in an existing draft, use structure-humanize.
 ---
 
 # Narrative Authenticity

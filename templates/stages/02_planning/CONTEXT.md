@@ -3,7 +3,7 @@ type: StageContract
 stage_id: "02_planning"
 name: Scene Architecture & Narrative Structures
 inputs:
-  - stages/01_onboarding/output/preferences.json
+  - preferences.md
   - stages/01_onboarding/output/bible/
   - stages/01_onboarding/output/bible/genre_bible.md
   - stages/01_onboarding/output/characters/
@@ -15,8 +15,8 @@ outputs:
   - stages/02_planning/output/structure_plan.md
   - stages/02_planning/output/character_arcs.md
   - stages/02_planning/output/trackers/
-  - stages/02_planning/output/threads.md
-  - stages/02_planning/output/canon.md
+  - threads.md
+  - canon.md
   - stages/02_planning/output/voice_exemplars.md
   - manuscript.json
 templates:
@@ -35,12 +35,12 @@ templates:
 3. **Trope Delivery & Continuity Trackers** — schedule reader contract in `output/structure_plan.md`:
    - Instantiate universal tracker (`tracker_lore_debt.md`) and genre tracker into `output/trackers/`.
    - Build **obligatory-scene ledger** in `structure_plan.md`: every trope milestone → scheduled scene ID (`sc-NNNN`).
-4. **Thread Architecture** — instantiate `output/threads.md`: initialize `th-01: Main Story (Spine)` and subplots (`th-02`, etc.) with polarity spectrums and dormancy thresholds.
+4. **Thread Architecture** — initialize root `threads.md` with `th-01: Main Story (Spine)` and subplots (`th-02`, etc.) with polarity spectrums and dormancy thresholds.
 5. **Character Arc Pass** — write `output/character_arcs.md`: assign cast arc types, schedule 9 arc milestones per character mapped to scenes, cross-wire into scene cards.
 6. **Structural Authenticity Pass** — apply Layer 1 of the `narrative-authenticity` skill to `structure_plan.md`: subplot map, nonlinearity plan, resolution variety, moral ambivalence scenes, intertextual anchors, escalation contour, and loose-end ledger.
-7. **Scene card authoring** — create atomic scene cards in `manuscript/ch-XX/sc-YYYY.md` from `scene_card.template.md`: 5 commandments (reserve "beat" strictly for Coyne micro-beats during evaluation), viscosity, structural dials, obligatory milestones, and threads.
-8. **Chapter assembly & break rationale** — group scenes into `manuscript/ch-XX/chapter.md` from `chapter.template.md`. Author mandatory `break_rationale` (hook, reveal withholding, POV pivot). Absence is a completeness failure.
-9. **Initialize production ledger and living reference docs**: `manuscript.json`, `output/canon.md`, `output/voice_exemplars.md`.
+7. **Scene card authoring** — create atomic scene cards in `manuscript/scenes/sc-YYYY.md` from `scene_card.template.md`: 5 commandments (reserve "beat" strictly for Coyne micro-beats during evaluation), viscosity, structural dials, obligatory milestones, and threads.
+8. **Chapter assembly & break rationale** — group scenes into `manuscript/chapters/ch-XX.md` from `chapter.template.md`. Author mandatory `break_rationale` (hook, reveal withholding, POV pivot). Absence is a completeness failure.
+9. **Initialize production ledger and living reference docs**: `manuscript.json`, root `canon.md`, `stages/02_planning/output/voice_exemplars.md`.
 
 ## Verification
 - `foolscap.md` exists, fits one page, and agrees with outline.

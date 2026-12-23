@@ -3,11 +3,11 @@ type: StageContract
 stage_id: "04_diagnostics_edits"
 name: Diagnostic Audits & Copy-Editing Revisions
 inputs:
-  - stages/03_drafting/output/chapters/
+  - manuscript/scenes/
   - stages/02_planning/output/structure_plan.md
   - stages/02_planning/output/character_arcs.md
   - stages/02_planning/output/trackers/
-  - stages/02_planning/output/canon.md
+  - canon.md
   - stages/02_planning/output/voice_exemplars.md
   - manuscript.json
   - narrative-authenticity skill

@@ -3,7 +3,7 @@ type: StageContract
 stage_id: "05_publishing"
 name: Serial Manuscript Compilation & eBook Rendering
 inputs:
-  - stages/03_drafting/output/chapters/  # gated by manuscript.json status
+  - manuscript/scenes/  # gated by manuscript.json status
   - manuscript.json
 outputs:
   - stages/05_publishing/output/manuscript.html

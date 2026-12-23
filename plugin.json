@@ -1,8 +1,8 @@
 {
   "name": "soundingboard",
   "displayName": "Soundingboard",
-  "version": "3.0.0",
-  "description": "Local-first, HITL novel-writing studio: authorial sovereignty rules, 25 craft & workflow skills, OKF knowledge bundles, and zero-prereq CLI.",
+  "version": "3.1.0",
+  "description": "An interactive partner for novelists that keeps you in charge of every word. Explore your own ideas one question at a time, spark new directions with quick clickable choices, and get gentle margin-note feedback right in your book folder without heavy templates.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Richard Elder"
@@ -12,8 +12,8 @@
     "url": "https://github.com/richardelder2/soundingboard-agy"
   },
   "suggestedPrompts": [
-    "Initialize a local-first Soundingboard novel workspace here",
-    "Graduate my draft from writers_room/ into manuscript/scenes/",
-    "Audit scene continuity and rhythm using the Bracket Method"
+    "Set up my book project in this folder and help me get started",
+    "Spark a few directions for a fuzzy character, twist, or scene",
+    "Read my latest draft and give me gentle notes without rewriting my voice"
   ]
 }

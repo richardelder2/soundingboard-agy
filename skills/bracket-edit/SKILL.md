@@ -1,6 +1,6 @@
 ---
 name: bracket-edit
-description: Deliver non-destructive developmental edits, linter bracket triage, and chapter revision plans in a Soundingboard workspace without rewriting author prose.
+description: Give gentle margin-note feedback (`[bracketed suggestions]`), audit-flag triage, and revision plans without rewriting your prose.
 ---
 
 # Bracket Edit & Revision
@@ -15,6 +15,6 @@ Collaborate with the author on developmental edits, diagnostic findings, and cha
    - Quote good prose verbatim; enclose all notes and draft suggestions in brackets using `[PRESERVE]`, `[CUT]`, `[REORDER]`, `[STRUCTURAL NOTE: ...]`, and `[DRAFT SUGGESTION: ...]`.
 2. **Linter Bracket Triage** (`./references/linter-bracket.md`):
    - Never overwrite `manuscript/` or `writers_room/` to silence an audit warning.
-   - Present flagged tells/cadence issues inline in brackets with 3 choices: **Option A (Cut)**, **Option B (Rephrase)**, **Option C (Keep → add to `tell_allowlist.md`)**.
+   - Present flagged tells/cadence issues inline in brackets, and use `ask_question` for each small batch of triage choices: **Cut**, **Rephrase**, or **Keep my voice (add to `tell_allowlist.md`)**.
 3. **Chapter Revision Plan** (`./references/revision.md`):
    - Combine mechanical `sb audit` metrics with `../../okf/narrative_audit_rubric.md`, propose 2–3 options per issue, and execute only author-approved edits.

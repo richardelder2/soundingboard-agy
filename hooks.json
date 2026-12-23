@@ -1,5 +1,30 @@
 {
-  "soundingboard-immunity-guard": {
+  "soundingboard-session": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./bin/sb hook session-start",
+        "timeout": 15
+      }
+    ]
+  },
+  "soundingboard-sovereignty-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./bin/sb hook pre-tool",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "soundingboard-reindex-sync": {
     "enabled": true,
     "PostToolUse": [
       {
@@ -7,8 +32,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'if [ -f manuscript.json ] && [ -d manuscript/scenes ]; then echo \"[soundingboard] Scene/workspace updated. Run sb reindex if scene frontmatter changed.\"; fi' || exit 0",
-            "timeout": 5
+            "command": "./bin/sb hook post-tool",
+            "timeout": 10
           }
         ]
       }

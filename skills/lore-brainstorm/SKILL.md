@@ -1,6 +1,6 @@
 ---
 name: lore-brainstorm
-description: Brainstorm worldbuilding, sci-fi/magic systems, factions, and character secrets in a Soundingboard workspace. Use whenever the author asks to brainstorm lore, worldbuilding, or subplot elements.
+description: Build a deep worldbuilding card (magic/tech rules, factions, hidden truths, and 3 scene beats) for your Story Bible. For quick back-and-forth idea pitching on any story element, use spark instead.
 ---
 
 # Lore & Worldbuilding Brainstorm Playbook Skill

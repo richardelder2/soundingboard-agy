@@ -1,6 +1,6 @@
 ---
 name: tactical-worldbuilding
-description: Build world codex entries, political economies, cultural taboos, and setting resistance in a Soundingboard workspace while preserving authorial sovereignty.
+description: Turn chosen worldbuilding ideas into structured Story Bible entries (cultures, politics, taboos, rules, and constraints). For pitching raw ideas first, use spark or lore-brainstorm.
 ---
 
 # Tactical Worldbuilding & Codex

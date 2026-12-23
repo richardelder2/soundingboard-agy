@@ -1,6 +1,6 @@
 ---
 name: subplot-resolution
-description: Audit thread resolution timing, eliminate ending clumping, and enforce the Loose-End Ledger in a Soundingboard workspace. Use whenever the author asks to audit subplot endings or check resolution variety.
+description: Subplot tools — space out subplot endings and track intentional loose ends so everything doesn't wrap up at once.
 ---
 
 # Subplot Resolution Variety Playbook Skill

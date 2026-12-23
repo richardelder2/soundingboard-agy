@@ -1,6 +1,6 @@
 ---
 name: subplot-collision
-description: Crash secondary subplots into the main plot at mid-book turning points to force irreversible Best Bad Choices.
+description: Subplot tools — crash a secondary storyline into your main plot at a turning point to force hard, irreversible choices.
 ---
 
 # Subplot Collision Playbook Skill

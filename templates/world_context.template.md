@@ -94,6 +94,6 @@ world/
 When an agent is assisting an author with planning or drafting:
 1. **Analyze Dramatic Stance:** Identify the 1 or 2 specific domains touched by the scene's core conflict.
 2. **Selective Pack:** Load *only* the matching files from that specific domain folder (e.g. `world/economy/` for a dock smuggling scene).
-3. **Respect Local Canon Over World Canon:** Local manuscript facts (`stages/02_planning/output/canon.md`) take precedence for immediate character states. If a contradiction appears between local and world, present it gently as an authorial opportunity:
+3. **Respect Local Canon Over World Canon:** Local manuscript facts (`canon.md`) take precedence for immediate character states. If a contradiction appears between local and world, present it gently as an authorial opportunity:
    `[Continuity Note: In world/cosmology/magic_rules.md, teleportation requires silver, but Scene 4 uses iron. Keep as [author exception] or align with world rule?]`
 4. **Author Exceptions Are Invariant:** Any fact tagged with `[author exception]` is deliberate authorial sovereignty (a miracle, a unique artifact, an intentional rule-break). **Never** flag an author exception as a defect.

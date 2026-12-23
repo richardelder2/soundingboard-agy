@@ -1,6 +1,6 @@
 ---
 name: structure-humanize
-description: Diagnose and repair structural AI tells in an existing draft—explained themes, missing subplots, linear time, uniform endings, and flat escalation.
+description: Diagnose and repair structural AI tells in an existing draft (explained themes, missing subplots, linear time, uniform endings, flat escalation) with an author-approved revision map.
 ---
 
 # Structure Humanize

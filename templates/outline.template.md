@@ -10,7 +10,7 @@ last_modified: [YYYY-MM-DD]
 
 # Macro Outline & Chapter Architecture
 
-*Produced by Stage 02 (Outline Pass). Expands the Foolscap and the filled Genre Bible beat sheet into a chapter-level production architecture. Each chapter row maps directly to an entry in `manuscript.json` and a beat file in `stages/02_planning/output/beats/`.*
+*Produced by Stage 02 (Outline Pass). Expands the Foolscap and the filled Genre Bible beat sheet into a chapter-level production architecture. Each chapter row maps directly to scenes in `manuscript.json` and beat files in `writers_room/beats/`.*
 
 ---
 

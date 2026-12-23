@@ -30,7 +30,7 @@ Each bible is a fill-in series template for a commercial genre cluster: a flagsh
 
 ## How the Pipeline Consumes These
 
-**Stage 01 — Trope Discovery:** After the questionnaire, select the genre bible with the author and fill its SERIES BIBLE section together (every `[FIELD]`). Save the filled copy to `stages/01_onboarding/output/bible/genre_bible.md` and record the chosen trope stack in `preferences.json`.
+**Stage 01 — Trope Discovery:** After the questionnaire, select the genre bible with the author and fill its SERIES BIBLE section together (every `[FIELD]`). Save the filled copy to `stages/01_onboarding/output/bible/genre_bible.md` and record the chosen trope stack in `preferences.md`.
 
 **Stage 02 — Beat Mapping:** The bible's beat sheet is the outline's chassis. Build the **obligatory-scene ledger** in `structure_plan.md`: every obligatory beat the stack promises (the one-bed beat, the bonding, the proof-object scene, the grovel, the cat's approval, the suppression motion, the heist breach) → scheduled chapter → delivered ✓/✗.
 

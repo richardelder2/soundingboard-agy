@@ -7,7 +7,7 @@ inputs:
   - setup/genre_bibles/INDEX.md
   - setup/trope_packs/INDEX.md
 outputs:
-  - stages/01_onboarding/output/preferences.json
+  - preferences.md
   - stages/01_onboarding/output/bible/world_bible.md
   - stages/01_onboarding/output/bible/genre_bible.md
   - stages/01_onboarding/output/characters/
@@ -45,17 +45,8 @@ Authors rarely arrive empty-handed: a synopsis, a foolscap, character sheets, a 
 3. Fill the bible's SERIES BIBLE section with the user, every `[FIELD]`. Apply the bibles' own gate: *if a field is hard to fill, the concept isn't ready* — loop back rather than leaving blanks.
 
 ## Output Artifacts (exact conventions — Stage 02 depends on these)
-1. **`output/preferences.json`**:
-   ```json
-   {
-     "blueprint": "setup/<blueprint file>",
-     "genre_bible": "setup/genre_bibles/<bible file>",
-     "trope_stack": "<dynamic> + <situation> + <flavor>",
-     "responses": [ { "question": "...", "answer": "..." } ],
-     "synthesis": "<approved concept summary>",
-     "logline": "<approved logline>"
-   }
-   ```
+1. **`preferences.md`** (YAML frontmatter + Story Profile section — seed via `sb init` if missing, or update in place with blueprint, genre bible, trope stack, logline, and approved concept summary).
+   *(Optionally save interview Q&A transcripts inside `stages/01_onboarding/output/`.)*
 2. **`output/bible/world_bible.md`** — frontmatter `type: WorldBible`, `genre`, `focus`, `last_modified`; body = the approved synthesis grouped into: Core Tech & World Rules · Setting & Aesthetic · Character Dynamics · Central Emergency & Stakes.
 3. **`output/bible/genre_bible.md`** — the chosen genre bible template with every `[FIELD]` filled.
 4. **`output/characters/<name>.md`** (one per significant character) — from `templates/character.template.md`: role, **arc_type** (positive change / flat / disillusionment / corruption / static), the arc engine (want / need / wound / lie / truth), introduction mode, voice register + sample lines. During the interview, listen for arc raw material — the wound and the lie usually surface in answers about flaws and blindspots; capture them in the character's own fields, and let Stage 02's Character Arc Pass make the arc-type call with the author.

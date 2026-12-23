@@ -24,7 +24,7 @@ Per ICM §3.2, agents consult this index to instantiate schema skeletons per sta
 
 ## 2. Genre-Conditional Continuity Trackers
 
-Instantiate the tracker matching the active genre (from `preferences.json`):
+Instantiate the tracker matching the active genre (from `preferences.md`):
 
 | Genre / Mode | Tracker Template | Output Path | Focus |
 |---|---|---|---|

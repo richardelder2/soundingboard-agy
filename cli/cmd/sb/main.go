@@ -3,16 +3,16 @@ package main
 import (
 	"fmt"
 	"os"
-	"strings"
 
 	"github.com/richardelder2/soundingboard-agy/cli/internal/audit"
 	"github.com/richardelder2/soundingboard-agy/cli/internal/compile"
 	"github.com/richardelder2/soundingboard-agy/cli/internal/contextpack"
+	"github.com/richardelder2/soundingboard-agy/cli/internal/hooks"
 	"github.com/richardelder2/soundingboard-agy/cli/internal/okf"
 	"github.com/richardelder2/soundingboard-agy/cli/internal/workspace"
 )
 
-const version = "3.0.0-dev"
+const version = "3.1.0"
 
 func main() {
 	if len(os.Args) < 2 {
@@ -54,8 +54,27 @@ func main() {
 	case "doctor":
 		err = workspace.Doctor(".")
 	case "context":
-		query := strings.Join(args, " ")
-		err = contextpack.Build(".", query)
+		mode, target := contextpack.ParseArgs(args)
+		var packet string
+		packet, err = contextpack.Format(".", mode, target)
+		if err == nil {
+			fmt.Print(packet)
+		}
+	case "hook":
+		if len(args) == 0 {
+			err = fmt.Errorf("usage: sb hook <session-start|pre-tool|post-tool>")
+		} else {
+			switch args[0] {
+			case "session-start":
+				err = hooks.SessionStart(os.Stdin, os.Stdout)
+			case "pre-tool":
+				err = hooks.PreToolUse(os.Stdin, os.Stdout)
+			case "post-tool":
+				err = hooks.PostToolUse(os.Stdin, os.Stdout)
+			default:
+				err = fmt.Errorf("unknown hook event %q (expected session-start, pre-tool, or post-tool)", args[0])
+			}
+		}
 	case "audit":
 		target := ""
 		if len(args) > 0 {
@@ -99,7 +118,8 @@ Usage:
   sb canon [--unverified]  Inspect canon.md entries and [unverified] tags
   sb threads               Summarize active and resolved threads in threads.md
   sb doctor                Validate workspace structure, manifest sync, and canon health
-  sb context [query]       Assemble a token-disciplined context packet
+  sb context [mode] [t]    Assemble a token-disciplined context packet
+  sb hook <event>          Handle Antigravity lifecycle hooks (JSON stdin/stdout)
   sb audit [path]          Run deterministic diagnostics (skips writers_room/ by default)
   sb okf-lint [dir]        Validate OKF markdown files
   sb compile [out.html]    Compile chapter playlists or scenes into print-ready HTML

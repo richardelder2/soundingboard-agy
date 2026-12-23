@@ -17,7 +17,7 @@ Momentum is sacred. The debrief never shames messy drafting; it acts as a cataly
 
 ## When to Use
 
-- **Immediately Post-Ingestion:** The author has just ingested a raw draft via `soundingboard ingest <file>` or dropped new text into `inputs/drafts/`.
+- **Immediately Post-Ingestion:** The author has just promoted a draft via `sb graduate <file>` or dropped new text into `writers_room/inputs/` or `writers_room/drafts/`.
 - **Chat Draft Drop:** The author pastes a rough scene or chapter draft directly into the conversation.
 - **Discovery Checkpoint:** The author has completed a drafting sprint and asks: *"What did I just write? Is this working? Where does the story want to go now?"*
 - **Scene Momentum Check:** Evaluating whether a raw draft created meaningful narrative progression or merely marked time.
@@ -35,8 +35,8 @@ sb context ingest-debrief [chapter_number_or_path]
 ```
 
 The packer deterministically assembles:
-1. The freshly ingested chapter draft text (`stages/03_drafting/output/chapters/chXX.md` or `inputs/drafts/`).
-2. Current established canon (`stages/02_planning/output/canon.md`) to distinguish new assertions from established lore.
+1. The freshly graduated scene (`manuscript/scenes/sc-XXXX.md`) or the explicitly named draft in `writers_room/drafts/` or `writers_room/inputs/`.
+2. Current established canon (`canon.md`) to distinguish new assertions from established lore.
 3. The preceding chapter’s exit anchor (~350 words) to verify chronological and emotional continuity.
 4. Active voice exemplars (`stages/02_planning/output/voice_exemplars.md`) to evaluate voice fidelity.
 
@@ -83,7 +83,7 @@ Map the interpersonal energy and behavioral subtext of the scene:
 ---
 
 ### 4. Continuity & Canon Sentry (The Silent Bookkeeper)
-Verify the physical reality of the book against `stages/02_planning/output/canon.md`:
+Verify the physical reality of the book against `canon.md`:
 
 - **Newly Established Facts:**
   - Names, ranks, titles, and nicknames introduced.

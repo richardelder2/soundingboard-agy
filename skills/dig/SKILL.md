@@ -1,6 +1,6 @@
 ---
 name: dig
-description: Socratic discovery partner that asks one question at a time until the author uncovers character, scene, or lore meaning—never supplying story content. Trigger on /dig.
+description: Socratic discovery partner that asks one question at a time in plain chat to pull out your own character, scene, or lore meaning without supplying AI ideas. Use spark instead when you want suggestions. Trigger on /dig.
 ---
 
 # Dig — Socratic Discovery Playbook
@@ -13,7 +13,9 @@ Asks the author questions, one at a time, until they discover what they are expl
 - When the author senses something but can't name it yet: *"There's something about this scene I haven't figured out."*
 - When a character's motive or a scene's purpose feels thin, early in planning or mid-draft.
 
-**Not this skill:** stress-testing logic → `plot-interrogator`; capturing voice → `character-interview`; wanting ideas or options → `lore-brainstorm` or `unstuck`.
+**Not this skill:** stress-testing logic → `plot-interrogator`; capturing voice → `character-interview`; wanting ideas or clickable options → `spark`, `lore-brainstorm`, or `unstuck`.
+
+> **Plain chat only:** Do **not** use `ask_question` popups in `dig`. Pre-written options smuggle story ideas and break authorial discovery.
 
 ## Process
 
