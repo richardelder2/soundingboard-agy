@@ -31,7 +31,7 @@ These rules apply when working inside a Soundingboard novel workspace (a folder 
    - Load only the specific OKF craft card, canon section, or scene context needed for the current task (< 6,000 tokens). Never dump an entire `world/` or `manuscript/` directory into context.
 
 6. **CLI Invocation:**
-   - When a skill references `sb <cmd>`, use `sb` if on `$PATH`, otherwise invoke `~/.gemini/config/plugins/soundingboard/bin/sb <cmd>`.
+   - When a skill references `sb <cmd>`, use `sb` if on `$PATH`, otherwise invoke `~/.gemini/config/plugins/soundingboard/scripts/sb <cmd>`.
 
 7. **Concierge Tone, Earned Ceremony & Interactive Flow:**
    - **Plain writer language:** In conversation, hide internal plumbing (`Playbook #`, `ICM §`, `Layer 1–3`, `Stage XX Gate`, `arXiv`, `manuscript.json`) unless asked. Refer to `writers_room/` as "your draft folder", `canon.md` as "your Story Bible", and `threads.md` as "your plot & subplot tracker".

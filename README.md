@@ -17,7 +17,7 @@
 - **OKF Knowledge Bundle (`okf/`):** 139 Open Knowledge Format craft cards, narrative audit rubrics, and voice calibration guides (including the Four Throughlines lens, Discovery Writer Fast-Track, and Blurb/Query craft guide).
 - **Lifecycle Hooks (`hooks.json`):** Cross-platform `sb hook` handlers providing dormant-safe `SessionStart` orientation, `PreToolUse` protection for `writers_room/inputs/` and Solo Mode scenes, and silent `PostToolUse` reindexing.
 - **Workspace Templates (`templates/`):** Local-first Markdown/YAML templates (`writers_room/`, `stages/`, `manuscript/`, `canon.md`, `threads.md`, `preferences.md`).
-- **Zero-Prereq Go CLI (`cli/`):** Single-binary `sb` tool with cross-platform GitHub Releases and auto-bootstrappers (`bin/sb` for Linux/macOS, `bin/sb.cmd` for Windows).
+- **Zero-Prereq Go CLI (`cli/`):** Single-binary `sb` tool with cross-platform GitHub Releases and auto-bootstrappers (`scripts/sb` for Linux/macOS, `scripts/sb.cmd` for Windows).
 
 ## Quickstart
 
@@ -29,7 +29,7 @@
    *(For local development, symlink this repository into `~/.gemini/config/plugins/soundingboard`.)*
 2. **Initialize a novel workspace:** Open any empty novel folder or Obsidian vault in Antigravity and ask:
    > *"Set up my book project in this folder and help me get started."*
-   *(Or run `bin/sb init` directly.)*
+   *(Or run `scripts/sb init` directly.)*
 
 ## `sb` CLI Commands
 
@@ -48,7 +48,7 @@
 | `sb okf-lint [dir]` | Validate OKF markdown files |
 | `sb compile [out.html]` | Compile scenes into clean, print-ready HTML |
 
-*(Windows note: if using `hooks.json` natively under `cmd.exe`, update hook commands to `bin\\sb.cmd hook <event>`.)*
+*(Windows note: if using `hooks.json` natively under `cmd.exe`, update hook commands to `scripts\\sb.cmd hook <event>`.)*
 
 ## Building Locally (Optional)
 
@@ -56,7 +56,7 @@ Pre-built binaries for Linux (`amd64`), macOS (`amd64`, `arm64`), and Windows (`
 
 ```bash
 cd cli
-go build -o ../bin/sb-local ./cmd/sb
+go build -o ../scripts/sb-local ./cmd/sb
 ```
 
 ## License

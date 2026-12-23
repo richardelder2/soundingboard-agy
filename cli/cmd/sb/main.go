@@ -12,7 +12,7 @@ import (
 	"github.com/richardelder2/soundingboard-agy/cli/internal/workspace"
 )
 
-const version = "3.1.0"
+const version = "3.1.1"
 
 func main() {
 	if len(os.Args) < 2 {

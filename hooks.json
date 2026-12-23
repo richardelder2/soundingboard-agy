@@ -4,7 +4,7 @@
     "SessionStart": [
       {
         "type": "command",
-        "command": "./bin/sb hook session-start",
+        "command": "./scripts/sb hook session-start",
         "timeout": 15
       }
     ]
@@ -17,7 +17,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "./bin/sb hook pre-tool",
+            "command": "./scripts/sb hook pre-tool",
             "timeout": 10
           }
         ]
@@ -32,7 +32,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "./bin/sb hook post-tool",
+            "command": "./scripts/sb hook post-tool",
             "timeout": 10
           }
         ]

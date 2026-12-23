@@ -1,4 +1,6 @@
 # Downloaded / compiled binaries
+scripts/sb-*
+scripts/sb.exe
 bin/sb-*
 bin/sb.exe
 cli/sb
