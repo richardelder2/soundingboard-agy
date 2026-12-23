@@ -15,9 +15,10 @@
 
 ## Quickstart
 
-1. Install the plugin from GitHub:
+1. Clone and install the plugin:
    ```bash
-   agy plugin install https://github.com/richardelder2/soundingboard-agy.git
+   git clone https://github.com/richardelder2/soundingboard-agy.git
+   agy plugin install ./soundingboard-agy
    ```
    *(For local development, symlink this repository into `~/.gemini/config/plugins/soundingboard`.)*
 2. Open any empty novel folder or Obsidian vault in Antigravity.
