@@ -1,0 +1,10 @@
+# Downloaded / compiled binaries
+bin/sb-*
+bin/sb.exe
+cli/sb
+cli/sb.exe
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp

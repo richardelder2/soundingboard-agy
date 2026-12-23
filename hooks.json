@@ -1,0 +1,17 @@
+{
+  "soundingboard-immunity-guard": {
+    "enabled": true,
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'if [ -f manuscript.json ] && [ -d manuscript/scenes ]; then echo \"[soundingboard] Scene/workspace updated. Run sb reindex if scene frontmatter changed.\"; fi' || exit 0",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

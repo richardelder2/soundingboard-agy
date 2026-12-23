@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+OS="$(uname -s | tr '[:upper:]' '[:lower:]')"
+ARCH="$(uname -m)"
+case "$ARCH" in
+  x86_64|amd64) ARCH="amd64" ;;
+  arm64|aarch64) ARCH="arm64" ;;
+  *) echo "Unsupported architecture: $ARCH" >&2; exit 1 ;;
+esac
+
+BIN_PATH="${SCRIPT_DIR}/sb-${OS}-${ARCH}"
+LOCAL_BIN="${SCRIPT_DIR}/sb-local"
+
+if [ -x "$LOCAL_BIN" ]; then
+  exec "$LOCAL_BIN" "$@"
+fi
+
+if [ ! -x "$BIN_PATH" ]; then
+  REPO="richardelder2/soundingboard-agy"
+  URL="https://github.com/${REPO}/releases/latest/download/sb-${OS}-${ARCH}"
+  echo "Downloading Soundingboard CLI (${OS}/${ARCH})..." >&2
+  curl -fsSL "$URL" -o "$BIN_PATH"
+  chmod +x "$BIN_PATH"
+fi
+
+exec "$BIN_PATH" "$@"

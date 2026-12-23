@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="sb-page-left" x1="16" y1="28" x2="64" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="sb-page-right" x1="64" y1="36" x2="106" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="sb-block-warm" x1="72" y1="20" x2="112" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left open book page (grounded manuscript) -->
+  <path d="M18 34c0-3.3 2.7-6 6-6h26c7.7 0 14 5.4 14 12v62c-4.5-4.5-10.8-7-17.5-7H24c-3.3 0-6-2.7-6-6V34z" fill="url(#sb-page-left)"/>
+  <path d="M30 46h22M30 58h22M30 70h16" stroke="#EEF2FF" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Right open book page (partially dissolved into atomic blocks) -->
+  <path d="M64 40c0-6.6 6.3-12 14-12h4v22h16v39c0 3.3-2.7 6-6 6H81.5C74.8 95 68.5 97.5 64 102V40z" fill="url(#sb-page-right)" opacity="0.92"/>
+  <path d="M74 70h14M74 82h12" stroke="#E0E7FF" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Center spine accent -->
+  <path d="M64 39v63" stroke="#312E81" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Atomic scene blocks lifting off the right page -->
+  <rect x="74" y="42" width="13" height="13" rx="3" fill="url(#sb-block-warm)"/>
+  <rect x="91" y="34" width="14" height="14" rx="3.5" fill="url(#sb-block-warm)" opacity="0.95"/>
+  <rect x="82" y="20" width="11" height="11" rx="2.8" fill="#FBBF24"/>
+  <rect x="100" y="52" width="11" height="11" rx="2.8" fill="#F59E0B" opacity="0.9"/>
+  <rect x="103" y="22" width="8" height="8" rx="2.2" fill="#FB923C" opacity="0.85"/>
+</svg>
